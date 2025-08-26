@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="JJC Cookies logo">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe8c2"/>
+      <stop offset="1" stop-color="#fff5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="32" fill="url(#bg)" stroke="#8b5e3c" stroke-width="6"/>
+  <circle cx="128" cy="120" r="70" fill="#d8a16d" stroke="#8b5e3c" stroke-width="6"/>
+  <g fill="#7a4e2d">
+    <circle cx="105" cy="95" r="8"/>
+    <circle cx="130" cy="110" r="7"/>
+    <circle cx="150" cy="95" r="6"/>
+    <circle cx="115" cy="130" r="5"/>
+    <circle cx="145" cy="140" r="7"/>
+  </g>
+  <text x="50%" y="210" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#3b2f2f">JJC Cookies</text>
+</svg>

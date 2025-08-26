@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Oatmeal Raisin">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#E7D8C5"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" fill="url(#g)"/>
+  <circle cx="400" cy="300" r="200" fill="#D8A16D" stroke="#8B5E3C" stroke-width="8"/>
+  <g fill="#7A4E2D">
+    <circle cx="320" cy="240" r="16"/>
+    <circle cx="360" cy="280" r="14"/>
+    <circle cx="450" cy="250" r="12"/>
+    <circle cx="420" cy="330" r="10"/>
+    <circle cx="480" cy="330" r="14"/>
+    <circle cx="360" cy="350" r="12"/>
+  </g>
+  <text x="50%" y="85%" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="42" fill="#3B2F2F">Oatmeal Raisin</text>
+</svg>
